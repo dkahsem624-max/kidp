@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>dab — 당신의 피부 위에서 작동하는 스마트 헬스 디바이스</title>
+  <meta name="description" content="dab은 피부에 부착하는 초소형 스마트 헬스 패치 디바이스입니다. 간편한 충전, 정밀한 센싱, 아름다운 디자인으로 당신의 건강을 모니터링합니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 네비게이션 -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" id="nav-logo">dab</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#product" class="nav-link">제품</a></li>
+        <li><a href="#design" class="nav-link">디자인</a></li>
+        <li><a href="#how-to-use" class="nav-link">사용법</a></li>
+        <li><a href="#specs" class="nav-link">사양</a></li>
+      </ul>
+      <a href="#buy" class="nav-cta" id="nav-cta">구매하기</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- 히어로 섹션 -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        헬스케어 혁신 디바이스
+      </div>
+      <h1 class="hero-title">
+        피부 위에 놓이는<br/>
+        <span class="hero-title-accent">스마트 헬스</span><br/>
+        모니터링
+      </h1>
+      <p class="hero-desc">
+        dab은 초박형 패치에 부착되어 당신의 신체 신호를<br/>
+        24시간 정밀하게 측정합니다. 아름다운 디자인과<br/>
+        탁월한 기술이 하나로 만나다.
+      </p>
+      <div class="hero-actions">
+        <a href="#buy" class="btn-primary" id="hero-cta-primary">지금 구매하기</a>
+        <a href="#product" class="btn-secondary" id="hero-cta-secondary">자세히 보기</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">24h</span>
+          <span class="stat-label">연속 측정</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">IP68</span>
+          <span class="stat-label">방수 등급</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">±0.1°</span>
+          <span class="stat-label">측정 정확도</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-image-wrapper">
+        <img src="main.png" alt="dab 스마트 헬스 패치 디바이스 메인 이미지" class="hero-product-img" id="hero-product-img" />
+        <div class="hero-glow"></div>
+        <div class="hero-ring hero-ring-1"></div>
+        <div class="hero-ring hero-ring-2"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 제품 섹션 -->
+  <section class="product-section" id="product">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">제품 갤러리</span>
+        <h2 class="section-title">모든 각도에서<br/>완벽한 디자인</h2>
+        <p class="section-desc">세심하게 설계된 폼팩터로 어떤 각도에서도<br/>아름다운 형태를 유지합니다.</p>
+      </div>
+
+      <div class="product-gallery">
+        <!-- 정면 뷰 -->
+        <div class="gallery-card gallery-card-large" id="gallery-main">
+          <div class="gallery-card-inner">
+            <img src="top.png" alt="dab 정면 뷰" class="gallery-img" />
+            <div class="gallery-overlay">
+              <span class="gallery-label">정면 뷰</span>
+              <p class="gallery-desc">간결하고 미니멀한 상단 디자인</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 측면 뷰 -->
+        <div class="gallery-card" id="gallery-side">
+          <div class="gallery-card-inner">
+            <img src="side.png" alt="dab 측면 뷰" class="gallery-img" />
+            <div class="gallery-overlay">
+              <span class="gallery-label">측면 뷰</span>
+              <p class="gallery-desc">슬림한 두께로 편안한 착용감</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 피부 착용 -->
+        <div class="gallery-card" id="gallery-skin">
+          <div class="gallery-card-inner">
+            <img src="skin.png" alt="dab 피부 착용 이미지" class="gallery-img" />
+            <div class="gallery-overlay">
+              <span class="gallery-label">실제 착용</span>
+              <p class="gallery-desc">피부에 자연스럽게 밀착</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 디자인 상세 섹션 -->
+  <section class="design-section" id="design">
+    <div class="container">
+      <div class="design-grid">
+        <div class="design-content">
+          <span class="section-tag">디자인 철학</span>
+          <h2 class="section-title">필요한 것만,<br/>완벽하게</h2>
+          <p class="design-text">
+            dab은 의료 기기의 복잡함을 걷어내고 본질에 집중합니다.
+            세이지 그린 컬러의 실리콘 바디, 광택 블랙 센서 버튼,
+            순백의 충전 포트. 세 가지 요소만으로 이루어진 미니멀한 미학.
+          </p>
+          <div class="design-features">
+            <div class="feature-item" id="feature-material">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                </svg>
+              </div>
+              <div class="feature-text">
+                <h4>의료용 실리콘</h4>
+                <p>피부 친화적 소재로 장시간 착용에도 자극이 없습니다.</p>
+              </div>
+            </div>
+            <div class="feature-item" id="feature-waterproof">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+                </svg>
+              </div>
+              <div class="feature-text">
+                <h4>IP68 완전 방수</h4>
+                <p>샤워, 수영 중에도 안전하게 착용 가능합니다.</p>
+              </div>
+            </div>
+            <div class="feature-item" id="feature-magnetic">
+              <div class="feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M8 12h8M12 8v8"/>
+                </svg>
+              </div>
+              <div class="feature-text">
+                <h4>마그네틱 충전</h4>
+                <p>강력한 자석 충전 방식으로 쉽고 빠르게 충전합니다.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="design-visual">
+          <div class="design-image-container">
+            <img src="main.png" alt="dab 디자인 상세" class="design-img" id="design-img" />
+            <div class="design-annotations">
+              <div class="annotation annotation-top" id="annotation-sensor">
+                <div class="annotation-dot"></div>
+                <div class="annotation-line"></div>
+                <div class="annotation-label">ECG 센서</div>
+              </div>
+              <div class="annotation annotation-bottom" id="annotation-charge">
+                <div class="annotation-dot"></div>
+                <div class="annotation-line"></div>
+                <div class="annotation-label">마그네틱 충전</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 스케치 섹션 (설계 과정) -->
+  <section class="sketch-section" id="sketch">
+    <div class="container">
+      <div class="sketch-grid">
+        <div class="sketch-visual">
+          <div class="sketch-image-wrapper">
+            <img src="sketch.png" alt="dab 제품 설계 스케치" class="sketch-img" id="sketch-img" />
+            <div class="sketch-badge">
+              <span>설계 도면</span>
+            </div>
+          </div>
+        </div>
+        <div class="sketch-content">
+          <span class="section-tag">설계 과정</span>
+          <h2 class="section-title">수백 번의 반복,<br/>하나의 완성</h2>
+          <p class="sketch-text">
+            dab의 모든 곡선과 버튼 위치는 수백 번의 프로토타이핑과
+            사용자 테스트를 거쳐 결정되었습니다. 인체공학적 편안함과
+            기술적 정밀함 사이의 완벽한 균형을 찾아냈습니다.
+          </p>
+          <div class="process-steps">
+            <div class="process-step">
+              <div class="step-number">01</div>
+              <div class="step-content">
+                <h4>리서치 & 컨셉</h4>
+                <p>사용자 행동 패턴과 의료 기준 분석</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <div class="step-number">02</div>
+              <div class="step-content">
+                <h4>프로토타이핑</h4>
+                <p>300+ 번의 폼팩터 실험과 테스트</p>
+              </div>
+            </div>
+            <div class="process-step">
+              <div class="step-number">03</div>
+              <div class="step-content">
+                <h4>최종 완성</h4>
+                <p>의료 인증과 디자인 어워드 동시 달성</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 사용법 섹션 -->
+  <section class="how-to-use-section" id="how-to-use">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">사용법</span>
+        <h2 class="section-title">3단계로 완성되는<br/>스마트 헬스케어</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card" id="step-1">
+          <div class="step-card-number">01</div>
+          <div class="step-card-image-wrapper">
+            <img src="detail.webp" alt="패치와 센서 준비" class="step-card-img" />
+          </div>
+          <h3 class="step-card-title">패치 & 센서 준비</h3>
+          <p class="step-card-desc">패키지에서 패치와 센서 모듈을 꺼내세요. 충전 독에서 센서 모듈을 분리합니다.</p>
+        </div>
+        <div class="step-card" id="step-2">
+          <div class="step-card-number">02</div>
+          <div class="step-card-image-wrapper">
+            <img src="howtouse.webp" alt="센서 독에 장착" class="step-card-img" />
+          </div>
+          <h3 class="step-card-title">센서 장착</h3>
+          <p class="step-card-desc">충전 독에 센서를 딸깍 소리가 날 때까지 눌러 장착합니다. 자석이 정렬을 도와줍니다.</p>
+        </div>
+        <div class="step-card" id="step-3">
+          <div class="step-card-number">03</div>
+          <div class="step-card-image-wrapper">
+            <img src="skin.png" alt="피부에 부착" class="step-card-img step-card-img-skin" />
+          </div>
+          <h3 class="step-card-title">피부에 부착</h3>
+          <p class="step-card-desc">패치를 피부에 부착하고 센서를 클릭하세요. 즉시 측정이 시작됩니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 스펙 섹션 -->
+  <section class="specs-section" id="specs">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">기술 사양</span>
+        <h2 class="section-title">숫자가 증명하는<br/>기술력</h2>
+      </div>
+      <div class="specs-grid">
+        <div class="spec-card" id="spec-size">
+          <div class="spec-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="3" y="3" width="18" height="18" rx="3"/>
+            </svg>
+          </div>
+          <div class="spec-value">32 × 40</div>
+          <div class="spec-unit">mm</div>
+          <div class="spec-label">기기 크기</div>
+        </div>
+        <div class="spec-card" id="spec-weight">
+          <div class="spec-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2a3 3 0 0 0-3 3v1H6a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-3V5a3 3 0 0 0-3-3z"/>
+            </svg>
+          </div>
+          <div class="spec-value">8.2</div>
+          <div class="spec-unit">g</div>
+          <div class="spec-label">무게</div>
+        </div>
+        <div class="spec-card" id="spec-battery">
+          <div class="spec-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="2" y="7" width="18" height="10" rx="2"/>
+              <path d="M22 11v2"/>
+            </svg>
+          </div>
+          <div class="spec-value">72</div>
+          <div class="spec-unit">시간</div>
+          <div class="spec-label">배터리 수명</div>
+        </div>
+        <div class="spec-card" id="spec-temp">
+          <div class="spec-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/>
+            </svg>
+          </div>
+          <div class="spec-value">±0.1</div>
+          <div class="spec-unit">°C</div>
+          <div class="spec-label">체온 정확도</div>
+        </div>
+        <div class="spec-card" id="spec-waterproof">
+          <div class="spec-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+            </svg>
+          </div>
+          <div class="spec-value">IP68</div>
+          <div class="spec-unit"></div>
+          <div class="spec-label">방수 등급</div>
+        </div>
+        <div class="spec-card" id="spec-bluetooth">
+          <div class="spec-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <polyline points="6.5 6.5 17.5 17.5 12 23 12 1 17.5 6.5 6.5 17.5"/>
+            </svg>
+          </div>
+          <div class="spec-value">BLE</div>
+          <div class="spec-unit">5.2</div>
+          <div class="spec-label">블루투스</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA 구매 섹션 -->
+  <section class="buy-section" id="buy">
+    <div class="buy-bg">
+      <div class="buy-orb buy-orb-1"></div>
+      <div class="buy-orb buy-orb-2"></div>
+    </div>
+    <div class="container">
+      <div class="buy-content">
+        <img src="top.png" alt="dab 제품" class="buy-product-img" />
+        <div class="buy-text">
+          <span class="section-tag">지금 시작하세요</span>
+          <h2 class="buy-title">건강 모니터링의<br/>새로운 기준</h2>
+          <p class="buy-desc">dab과 함께 24시간 정밀한 건강 데이터를 확인하세요.</p>
+          <div class="buy-price">
+            <span class="price-label">출시가</span>
+            <span class="price-value">₩ 189,000</span>
+          </div>
+          <div class="buy-actions">
+            <a href="#" class="btn-primary" id="buy-btn-primary">지금 구매하기</a>
+            <a href="#" class="btn-outline" id="buy-btn-learn">제품 소개서 받기</a>
+          </div>
+          <p class="buy-note">* 무료 배송 | 30일 무료 반품 | 1년 보증</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 푸터 -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">dab</span>
+          <p class="footer-tagline">피부 위에 놓이는 스마트 헬스</p>
+        </div>
+        <div class="footer-links-group">
+          <h5>제품</h5>
+          <a href="#product">제품 소개</a>
+          <a href="#design">디자인</a>
+          <a href="#specs">기술 사양</a>
+        </div>
+        <div class="footer-links-group">
+          <h5>지원</h5>
+          <a href="#">사용 설명서</a>
+          <a href="#">FAQ</a>
+          <a href="#">A/S 신청</a>
+        </div>
+        <div class="footer-links-group">
+          <h5>회사</h5>
+          <a href="#">회사 소개</a>
+          <a href="#">채용</a>
+          <a href="#">문의하기</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 dab. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">개인정보처리방침</a>
+          <a href="#">이용약관</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
